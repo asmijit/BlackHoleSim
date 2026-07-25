@@ -38,26 +38,29 @@ elseif(CMAKE_CXX_COMPILER_ID STREQUAL "GNU")
 endif()
 
 # ---------------------------------------------------------------------------
-# Source Files
+# Dependencies
 # ---------------------------------------------------------------------------
 
-add_executable(BlackHoleSimulator
-    src/main.cpp
-    src/Application.cpp
-)
+find_package(glfw3 REQUIRED)
+
 # ---------------------------------------------------------------------------
 # Executable
 # ---------------------------------------------------------------------------
 
 add_executable(${PROJECT_NAME}
-    ${PROJECT_SOURCES}
+    src/main.cpp
+    src/Application.cpp
+    src/Window.cpp
 )
 
 target_include_directories(${PROJECT_NAME}
     PRIVATE
         include
 )
-
+target_link_libraries(${PROJECT_NAME}
+    PRIVATE
+        glfw
+)
 # ---------------------------------------------------------------------------
 # Output Directories
 # ---------------------------------------------------------------------------

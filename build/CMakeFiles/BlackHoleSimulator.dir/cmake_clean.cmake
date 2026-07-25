@@ -1,5 +1,9 @@
 file(REMOVE_RECURSE
   "CMakeFiles/BlackHoleSimulator.dir/link.d"
+  "CMakeFiles/BlackHoleSimulator.dir/src/Application.cpp.o"
+  "CMakeFiles/BlackHoleSimulator.dir/src/Application.cpp.o.d"
+  "CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.o"
+  "CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.o.d"
   "CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o"
   "CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o.d"
   "bin/BlackHoleSimulator"
