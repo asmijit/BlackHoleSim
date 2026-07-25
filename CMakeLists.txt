@@ -4,8 +4,24 @@ project(
     BlackHoleSimulator
     VERSION 0.1.0
     DESCRIPTION "A modern C++20 Black Hole Simulator"
-    LANGUAGES CXX
+    LANGUAGES C CXX
 )
+
+# # ---------------------------------------------------------------------------
+# # Dependencies
+# # ---------------------------------------------------------------------------
+
+# include(FetchContent)
+
+# find_package(glfw3 REQUIRED)
+
+# FetchContent_Declare(
+#     glad
+#     GIT_REPOSITORY https://github.com/Dav1dde/glad.git
+#     GIT_TAG v2.0.8
+# )
+
+# FetchContent_MakeAvailable(glad)
 
 # ---------------------------------------------------------------------------
 # C++ Standard
@@ -44,6 +60,19 @@ endif()
 find_package(glfw3 REQUIRED)
 
 # ---------------------------------------------------------------------------
+# GLAD
+# ---------------------------------------------------------------------------
+
+add_library(glad
+    third_party/glad/src/glad.c
+)
+
+target_include_directories(glad
+    PUBLIC
+        third_party/glad/include
+)
+
+# ---------------------------------------------------------------------------
 # Executable
 # ---------------------------------------------------------------------------
 
@@ -56,10 +85,12 @@ add_executable(${PROJECT_NAME}
 target_include_directories(${PROJECT_NAME}
     PRIVATE
         include
+        third_party/glad/include
 )
 target_link_libraries(${PROJECT_NAME}
     PRIVATE
         glfw
+        glad
 )
 # ---------------------------------------------------------------------------
 # Output Directories
@@ -80,4 +111,4 @@ set_target_properties(${PROJECT_NAME} PROPERTIES
 #     PRIVATE
 #         OpenGL::GL
 #         glfw
-# )
+# )tree

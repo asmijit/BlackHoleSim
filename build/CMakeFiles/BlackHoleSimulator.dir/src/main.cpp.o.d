@@ -2,6 +2,7 @@ CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o: \
  /home/xorgy-cachy/cpp/projects/BlackHole/src/main.cpp \
  /usr/include/stdc-predef.h \
  /home/xorgy-cachy/cpp/projects/BlackHole/include/Application.hpp \
+ /home/xorgy-cachy/cpp/projects/BlackHole/include/Renderer.hpp \
  /home/xorgy-cachy/cpp/projects/BlackHole/include/Window.hpp \
  /usr/include/GLFW/glfw3.h \
  /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/include/stddef.h \
@@ -14,5 +15,4 @@ CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o: \
  /usr/include/bits/types.h /usr/include/bits/typesizes.h \
  /usr/include/bits/time64.h /usr/include/bits/wchar.h \
  /usr/include/bits/stdint-intn.h /usr/include/bits/stdint-uintn.h \
- /usr/include/bits/stdint-least.h /usr/include/GL/gl.h \
- /usr/include/GL/glext.h /usr/include/KHR/khrplatform.h
+ /usr/include/bits/stdint-least.h

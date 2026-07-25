@@ -117,6 +117,19 @@ depend:
 .PHONY : depend
 
 #=============================================================================
+# Target rules for targets named glad
+
+# Build rule for target.
+glad: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 glad
+.PHONY : glad
+
+# fast build rule for target.
+glad/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/glad.dir/build.make CMakeFiles/glad.dir/build
+.PHONY : glad/fast
+
+#=============================================================================
 # Target rules for targets named BlackHoleSimulator
 
 # Build rule for target.
@@ -201,6 +214,30 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BlackHoleSimulator.dir/build.make CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
+third_party/glad/src/glad.o: third_party/glad/src/glad.c.o
+.PHONY : third_party/glad/src/glad.o
+
+# target to build an object file
+third_party/glad/src/glad.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/glad.dir/build.make CMakeFiles/glad.dir/third_party/glad/src/glad.c.o
+.PHONY : third_party/glad/src/glad.c.o
+
+third_party/glad/src/glad.i: third_party/glad/src/glad.c.i
+.PHONY : third_party/glad/src/glad.i
+
+# target to preprocess a source file
+third_party/glad/src/glad.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/glad.dir/build.make CMakeFiles/glad.dir/third_party/glad/src/glad.c.i
+.PHONY : third_party/glad/src/glad.c.i
+
+third_party/glad/src/glad.s: third_party/glad/src/glad.c.s
+.PHONY : third_party/glad/src/glad.s
+
+# target to generate assembly for a file
+third_party/glad/src/glad.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/glad.dir/build.make CMakeFiles/glad.dir/third_party/glad/src/glad.c.s
+.PHONY : third_party/glad/src/glad.c.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -210,6 +247,7 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... BlackHoleSimulator"
+	@echo "... glad"
 	@echo "... src/Application.o"
 	@echo "... src/Application.i"
 	@echo "... src/Application.s"
@@ -219,6 +257,9 @@ help:
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
+	@echo "... third_party/glad/src/glad.o"
+	@echo "... third_party/glad/src/glad.i"
+	@echo "... third_party/glad/src/glad.s"
 .PHONY : help
 
 

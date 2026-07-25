@@ -3,7 +3,9 @@
 
 CMakeFiles/BlackHoleSimulator.dir/src/Application.cpp.o: /home/xorgy-cachy/cpp/projects/BlackHole/src/Application.cpp \
   /home/xorgy-cachy/cpp/projects/BlackHole/include/Application.hpp \
+  /home/xorgy-cachy/cpp/projects/BlackHole/include/Renderer.hpp \
   /home/xorgy-cachy/cpp/projects/BlackHole/include/Window.hpp \
+  /usr/include/GLFW/glfw3.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
   /usr/include/asm-generic/errno-base.h \
@@ -34,6 +36,8 @@ CMakeFiles/BlackHoleSimulator.dir/src/Application.cpp.o: /home/xorgy-cachy/cpp/p
   /usr/include/bits/select.h \
   /usr/include/bits/setjmp.h \
   /usr/include/bits/stdint-intn.h \
+  /usr/include/bits/stdint-least.h \
+  /usr/include/bits/stdint-uintn.h \
   /usr/include/bits/stdio_lim.h \
   /usr/include/bits/stdlib-float.h \
   /usr/include/bits/struct_mutex.h \
@@ -207,6 +211,7 @@ CMakeFiles/BlackHoleSimulator.dir/src/Application.cpp.o: /home/xorgy-cachy/cpp/p
   /usr/include/pthread.h \
   /usr/include/sched.h \
   /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
   /usr/include/stdio.h \
   /usr/include/stdlib.h \
   /usr/include/sys/cdefs.h \
@@ -217,14 +222,14 @@ CMakeFiles/BlackHoleSimulator.dir/src/Application.cpp.o: /home/xorgy-cachy/cpp/p
   /usr/include/wchar.h \
   /usr/include/wctype.h \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/include/stdarg.h \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/include/stddef.h
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/include/stddef.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/include/stdint.h
 
 CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.o: /home/xorgy-cachy/cpp/projects/BlackHole/src/Window.cpp \
   /home/xorgy-cachy/cpp/projects/BlackHole/include/Window.hpp \
-  /usr/include/GL/gl.h \
-  /usr/include/GL/glext.h \
+  /home/xorgy-cachy/cpp/projects/BlackHole/third_party/glad/include/KHR/khrplatform.h \
+  /home/xorgy-cachy/cpp/projects/BlackHole/third_party/glad/include/glad/glad.h \
   /usr/include/GLFW/glfw3.h \
-  /usr/include/KHR/khrplatform.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
   /usr/include/asm-generic/errno-base.h \
@@ -446,8 +451,29 @@ CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.o: /home/xorgy-cachy/cpp/projec
 
 CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o: /home/xorgy-cachy/cpp/projects/BlackHole/src/main.cpp \
   /home/xorgy-cachy/cpp/projects/BlackHole/include/Application.hpp \
+  /home/xorgy-cachy/cpp/projects/BlackHole/include/Renderer.hpp \
   /home/xorgy-cachy/cpp/projects/BlackHole/include/Window.hpp \
-  /usr/include/stdc-predef.h
+  /usr/include/GLFW/glfw3.h \
+  /usr/include/bits/libc-header-start.h \
+  /usr/include/bits/long-double.h \
+  /usr/include/bits/stdint-intn.h \
+  /usr/include/bits/stdint-least.h \
+  /usr/include/bits/stdint-uintn.h \
+  /usr/include/bits/time64.h \
+  /usr/include/bits/timesize.h \
+  /usr/include/bits/types.h \
+  /usr/include/bits/typesizes.h \
+  /usr/include/bits/wchar.h \
+  /usr/include/bits/wordsize.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/gnu/stubs-64.h \
+  /usr/include/gnu/stubs.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/sys/cdefs.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/include/stddef.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/include/stdint.h
 
 bin/BlackHoleSimulator: /usr/lib/Scrt1.o \
   /usr/lib/crti.o \
@@ -457,6 +483,7 @@ bin/BlackHoleSimulator: /usr/lib/Scrt1.o \
   /usr/lib/libc.so \
   /usr/lib/libgcc_s.so \
   /usr/lib/libgcc_s.so.1 \
+  /usr/lib/libgcc_s_asneeded.so \
   /usr/lib/libm.so \
   /usr/lib/libstdc++.so \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o \
@@ -470,7 +497,8 @@ bin/BlackHoleSimulator: /usr/lib/Scrt1.o \
   /usr/lib/libmvec.so.1 \
   CMakeFiles/BlackHoleSimulator.dir/src/Application.cpp.o \
   CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.o \
-  CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o
+  CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o \
+  libglad.a
 
 
 CMakeFiles/BlackHoleSimulator.dir/src/Application.cpp.o:
@@ -489,13 +517,7 @@ CMakeFiles/BlackHoleSimulator.dir/src/Application.cpp.o:
 
 /usr/lib/crtn.o:
 
-CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.o:
-
-/usr/include/stdint.h:
-
-/usr/include/bits/stdint-uintn.h:
-
-/usr/include/bits/stdint-least.h:
+/home/xorgy-cachy/cpp/projects/BlackHole/third_party/glad/include/KHR/khrplatform.h:
 
 /home/xorgy-cachy/cpp/projects/BlackHole/src/Window.cpp:
 
@@ -509,11 +531,11 @@ CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.o:
 
 /usr/include/sys/single_threaded.h:
 
-/usr/include/GLFW/glfw3.h:
-
-/usr/include/sys/cdefs.h:
-
 /usr/include/stdlib.h:
+
+CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.o:
+
+/usr/include/stdint.h:
 
 /usr/include/sched.h:
 
@@ -523,9 +545,9 @@ CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.o:
 
 /usr/include/linux/types.h:
 
-/usr/include/GL/gl.h:
-
 /usr/include/linux/stddef.h:
+
+/usr/lib/libgcc_s_asneeded.so:
 
 /usr/include/linux/sched/types.h:
 
@@ -542,6 +564,8 @@ CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o:
 /usr/include/errno.h:
 
 /usr/include/c++/16.1.1/x86_64-pc-linux-gnu/bits/os_defines.h:
+
+libglad.a:
 
 /usr/lib/libc.so.6:
 
@@ -564,8 +588,6 @@ CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o:
 /usr/include/c++/16.1.1/x86_64-pc-linux-gnu/bits/atomic_word.h:
 
 /usr/include/c++/16.1.1/typeinfo:
-
-/usr/include/GL/glext.h:
 
 /usr/include/c++/16.1.1/tuple:
 
@@ -590,6 +612,8 @@ CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o:
 /usr/include/c++/16.1.1/ios:
 
 /usr/include/c++/16.1.1/ext/atomicity.h:
+
+/home/xorgy-cachy/cpp/projects/BlackHole/third_party/glad/include/glad/glad.h:
 
 /usr/include/linux/errno.h:
 
@@ -619,10 +643,6 @@ CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o:
 
 /usr/include/c++/16.1.1/bits/stringfwd.h:
 
-/usr/include/c++/16.1.1/cstddef:
-
-/usr/include/c++/16.1.1/bits/streambuf.tcc:
-
 /usr/include/c++/16.1.1/bits/stl_pair.h:
 
 /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtendS.o:
@@ -647,9 +667,7 @@ CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o:
 
 /usr/include/c++/16.1.1/bits/stdexcept_throwfwd.h:
 
-/usr/include/bits/types/struct_FILE.h:
-
-/usr/include/asm/types.h:
+/usr/include/c++/16.1.1/bits/stdexcept_except.h:
 
 /usr/include/bits/atomic_wide_counter.h:
 
@@ -660,6 +678,10 @@ CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o:
 /usr/include/bits/types/__locale_t.h:
 
 /usr/include/bits/types/FILE.h:
+
+/usr/include/sys/cdefs.h:
+
+/usr/include/GLFW/glfw3.h:
 
 /usr/include/c++/16.1.1/bits/utility.h:
 
@@ -675,9 +697,19 @@ CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o:
 
 /usr/include/c++/16.1.1/bits/cxxabi_init_exception.h:
 
+/usr/include/c++/16.1.1/bits/stdexcept_throw.h:
+
+/usr/include/bits/endian.h:
+
 /usr/include/asm/errno.h:
 
 /usr/include/bits/thread-shared-types.h:
+
+/usr/include/bits/stdint-uintn.h:
+
+/usr/include/bits/sched.h:
+
+/usr/include/bits/types/cookie_io_functions_t.h:
 
 /usr/include/c++/16.1.1/ext/type_traits.h:
 
@@ -693,9 +725,15 @@ CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o:
 
 /usr/include/bits/select.h:
 
-/usr/include/bits/sched.h:
+/usr/include/bits/pthreadtypes.h:
 
-/usr/include/bits/types/cookie_io_functions_t.h:
+/usr/include/gnu/stubs.h:
+
+/usr/include/c++/16.1.1/bits/functexcept.h:
+
+/usr/include/bits/pthreadtypes-arch.h:
+
+/usr/include/c++/16.1.1/bits/exception_defines.h:
 
 /usr/include/stdc-predef.h:
 
@@ -707,35 +745,11 @@ CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o:
 
 /usr/include/c++/16.1.1/bits/invoke.h:
 
-/usr/include/c++/16.1.1/initializer_list:
-
-/usr/include/asm-generic/types.h:
-
-/usr/include/asm-generic/errno-base.h:
-
-/usr/include/asm/posix_types.h:
-
-/usr/include/asm/posix_types_64.h:
-
-/usr/lib/libatomic_asneeded.so:
-
-/usr/include/c++/16.1.1/bits/iterator_concepts.h:
-
 /usr/include/c++/16.1.1/bits/alloc_traits.h:
-
-/usr/include/bits/types/__mbstate_t.h:
-
-/usr/include/bits/time.h:
-
-/usr/include/bits/stdio_lim.h:
 
 /usr/include/bits/types/struct_timeval.h:
 
 /usr/include/bits/libc-header-start.h:
-
-/usr/include/bits/types/sigset_t.h:
-
-/usr/include/c++/16.1.1/bits/ranges_cmp.h:
 
 /usr/include/c++/16.1.1/x86_64-pc-linux-gnu/bits/gthr.h:
 
@@ -745,45 +759,53 @@ CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o:
 
 /usr/include/bits/pthread_stack_min-dynamic.h:
 
+/usr/include/bits/stdint-least.h:
+
 /usr/include/alloca.h:
 
 /usr/include/c++/16.1.1/bits/functional_hash.h:
 
-/usr/include/asm/bitsperlong.h:
+/usr/include/asm/types.h:
 
-/usr/include/bits/types/locale_t.h:
-
-/usr/include/c++/16.1.1/bits/ostream_insert.h:
-
-/usr/include/asm-generic/int-ll64.h:
-
-/usr/include/c++/16.1.1/x86_64-pc-linux-gnu/bits/cpu_defines.h:
-
-/usr/include/c++/16.1.1/bits/new_except.h:
-
-/usr/include/bits/floatn.h:
-
-/usr/include/c++/16.1.1/bits/exception_ptr.h:
-
-/usr/include/bits/pthreadtypes.h:
-
-/usr/include/bits/types/time_t.h:
-
-/usr/lib/libc_nonshared.a:
-
-/usr/include/c++/16.1.1/bits/char_traits.h:
-
-/usr/include/c++/16.1.1/bits/streambuf_iterator.h:
-
-/home/xorgy-cachy/cpp/projects/BlackHole/include/Application.hpp:
+/usr/include/bits/types/struct_FILE.h:
 
 /usr/include/bits/stdlib-float.h:
 
 /usr/include/bits/time64.h:
 
+/usr/include/bits/types/__mbstate_t.h:
+
+/usr/include/bits/stdio_lim.h:
+
+/usr/include/bits/time.h:
+
+/usr/include/asm/posix_types.h:
+
+/usr/include/asm/posix_types_64.h:
+
+/usr/lib/libatomic_asneeded.so:
+
+/usr/include/c++/16.1.1/bits/iterator_concepts.h:
+
 /usr/include/bits/byteswap.h:
 
-/usr/include/KHR/khrplatform.h:
+/usr/include/c++/16.1.1/initializer_list:
+
+/usr/include/asm-generic/errno-base.h:
+
+/usr/include/asm-generic/types.h:
+
+/usr/include/c++/16.1.1/cstddef:
+
+/usr/include/c++/16.1.1/bits/streambuf.tcc:
+
+/home/xorgy-cachy/cpp/projects/BlackHole/include/Renderer.hpp:
+
+/usr/lib/libatomic.so:
+
+/usr/include/features.h:
+
+/usr/include/bits/endianness.h:
 
 /usr/include/bits/cpu-set.h:
 
@@ -797,11 +819,31 @@ CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o:
 
 /usr/include/bits/long-double.h:
 
-/usr/lib/libatomic.so:
+/usr/include/asm/bitsperlong.h:
 
-/usr/include/features.h:
+/usr/include/c++/16.1.1/x86_64-pc-linux-gnu/bits/cpu_defines.h:
 
-/usr/include/bits/endianness.h:
+/usr/include/c++/16.1.1/bits/new_except.h:
+
+/usr/include/bits/floatn.h:
+
+/usr/include/c++/16.1.1/bits/exception_ptr.h:
+
+/usr/include/bits/types/time_t.h:
+
+/usr/lib/libc_nonshared.a:
+
+/usr/include/c++/16.1.1/bits/char_traits.h:
+
+/usr/include/c++/16.1.1/bits/streambuf_iterator.h:
+
+/home/xorgy-cachy/cpp/projects/BlackHole/include/Application.hpp:
+
+/usr/include/bits/types/locale_t.h:
+
+/usr/include/c++/16.1.1/bits/ostream_insert.h:
+
+/usr/include/asm-generic/int-ll64.h:
 
 /usr/include/bits/locale.h:
 
@@ -819,8 +861,6 @@ CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o:
 
 /usr/include/bits/errno.h:
 
-/usr/include/bits/types/mbstate_t.h:
-
 /usr/include/c++/16.1.1/x86_64-pc-linux-gnu/bits/c++config.h:
 
 /home/xorgy-cachy/cpp/projects/BlackHole/include/Window.hpp:
@@ -833,13 +873,11 @@ CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o:
 
 /usr/include/bits/floatn-common.h:
 
-/usr/include/gnu/stubs.h:
+/usr/include/bits/types/mbstate_t.h:
 
-/usr/include/c++/16.1.1/bits/functexcept.h:
+/usr/include/c++/16.1.1/bits/ranges_cmp.h:
 
-/usr/include/bits/pthreadtypes-arch.h:
-
-/usr/include/c++/16.1.1/bits/exception_defines.h:
+/usr/include/bits/types/sigset_t.h:
 
 /usr/include/bits/types/struct_sched_param.h:
 
@@ -877,9 +915,13 @@ CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o:
 
 /usr/include/c++/16.1.1/bits/charconv.h:
 
-/usr/include/c++/16.1.1/bits/stdexcept_except.h:
-
 /usr/include/bits/wordsize.h:
+
+/usr/include/c++/16.1.1/bits/requires_hosted.h:
+
+/usr/include/bits/types/struct_timespec.h:
+
+/usr/include/c++/16.1.1/bits/ranges_util.h:
 
 /usr/include/c++/16.1.1/backward/binders.h:
 
@@ -935,12 +977,6 @@ CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o:
 
 /usr/include/c++/16.1.1/bits/max_size_type.h:
 
-/usr/include/bits/types/struct_timespec.h:
-
-/usr/include/c++/16.1.1/bits/ranges_util.h:
-
-/usr/include/c++/16.1.1/bits/requires_hosted.h:
-
 /usr/include/c++/16.1.1/bits/basic_string.tcc:
 
 /usr/include/c++/16.1.1/bits/ptr_traits.h:
@@ -966,7 +1002,3 @@ CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o:
 /usr/include/bits/types/__FILE.h:
 
 /usr/include/c++/16.1.1/bits/range_access.h:
-
-/usr/include/bits/endian.h:
-
-/usr/include/c++/16.1.1/bits/stdexcept_throw.h:

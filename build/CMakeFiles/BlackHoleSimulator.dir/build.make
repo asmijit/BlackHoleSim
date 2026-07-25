@@ -129,6 +129,7 @@ bin/BlackHoleSimulator: CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.o
 bin/BlackHoleSimulator: CMakeFiles/BlackHoleSimulator.dir/build.make
 bin/BlackHoleSimulator: CMakeFiles/BlackHoleSimulator.dir/compiler_depend.ts
 bin/BlackHoleSimulator: /usr/lib/libglfw.so.3.4
+bin/BlackHoleSimulator: libglad.a
 bin/BlackHoleSimulator: CMakeFiles/BlackHoleSimulator.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable bin/BlackHoleSimulator"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/BlackHoleSimulator.dir/link.txt --verbose=$(VERBOSE)

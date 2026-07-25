@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/xorgy-cachy/cpp/projects/BlackHole/include
+CXX_INCLUDES = -I/home/xorgy-cachy/cpp/projects/BlackHole/include -I/home/xorgy-cachy/cpp/projects/BlackHole/third_party/glad/include
 
 CXX_FLAGS = -std=c++20 -Wall -Wextra -Wpedantic -Wconversion -Wshadow
 

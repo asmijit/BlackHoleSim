@@ -8,6 +8,7 @@ int Application::run()
 
     while(!m_window.shouldClose())
     {
+        m_renderer.render();
         m_window.update();
     }
 

@@ -2,6 +2,7 @@ CMakeFiles/BlackHoleSimulator.dir/src/Application.cpp.o: \
  /home/xorgy-cachy/cpp/projects/BlackHole/src/Application.cpp \
  /usr/include/stdc-predef.h \
  /home/xorgy-cachy/cpp/projects/BlackHole/include/Application.hpp \
+ /home/xorgy-cachy/cpp/projects/BlackHole/include/Renderer.hpp \
  /home/xorgy-cachy/cpp/projects/BlackHole/include/Window.hpp \
  /usr/include/GLFW/glfw3.h \
  /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/include/stddef.h \
@@ -14,9 +15,7 @@ CMakeFiles/BlackHoleSimulator.dir/src/Application.cpp.o: \
  /usr/include/bits/types.h /usr/include/bits/typesizes.h \
  /usr/include/bits/time64.h /usr/include/bits/wchar.h \
  /usr/include/bits/stdint-intn.h /usr/include/bits/stdint-uintn.h \
- /usr/include/bits/stdint-least.h /usr/include/GL/gl.h \
- /usr/include/GL/glext.h /usr/include/KHR/khrplatform.h \
- /usr/include/c++/16.1.1/iostream \
+ /usr/include/bits/stdint-least.h /usr/include/c++/16.1.1/iostream \
  /usr/include/c++/16.1.1/bits/requires_hosted.h \
  /usr/include/c++/16.1.1/x86_64-pc-linux-gnu/bits/c++config.h \
  /usr/include/c++/16.1.1/x86_64-pc-linux-gnu/bits/os_defines.h \
