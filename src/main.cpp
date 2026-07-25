@@ -1,7 +1,8 @@
-#include <iostream>
+#include "../include/Application.hpp"
 
 int main()
 {
-    std::cout<<"Hello World!"<<"\n";
-    return 0;
+    Application application;
+    return application.run();
+
 }

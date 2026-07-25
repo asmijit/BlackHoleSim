@@ -41,11 +41,10 @@ endif()
 # Source Files
 # ---------------------------------------------------------------------------
 
-file(GLOB_RECURSE PROJECT_SOURCES
-    CONFIGURE_DEPENDS
-    src/*.cpp
+add_executable(BlackHoleSimulator
+    src/main.cpp
+    src/Application.cpp
 )
-
 # ---------------------------------------------------------------------------
 # Executable
 # ---------------------------------------------------------------------------
