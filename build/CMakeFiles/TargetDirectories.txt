@@ -1,0 +1,3 @@
+/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/BlackHoleSimulator.dir
+/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/edit_cache.dir
+/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/rebuild_cache.dir
