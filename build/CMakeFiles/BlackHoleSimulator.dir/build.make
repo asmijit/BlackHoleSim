@@ -100,10 +100,38 @@ CMakeFiles/BlackHoleSimulator.dir/src/Application.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/BlackHoleSimulator.dir/src/Application.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/xorgy-cachy/cpp/projects/BlackHole/src/Application.cpp -o CMakeFiles/BlackHoleSimulator.dir/src/Application.cpp.s
 
+CMakeFiles/BlackHoleSimulator.dir/src/Renderer.cpp.o: CMakeFiles/BlackHoleSimulator.dir/flags.make
+CMakeFiles/BlackHoleSimulator.dir/src/Renderer.cpp.o: /home/xorgy-cachy/cpp/projects/BlackHole/src/Renderer.cpp
+CMakeFiles/BlackHoleSimulator.dir/src/Renderer.cpp.o: CMakeFiles/BlackHoleSimulator.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/BlackHoleSimulator.dir/src/Renderer.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BlackHoleSimulator.dir/src/Renderer.cpp.o -MF CMakeFiles/BlackHoleSimulator.dir/src/Renderer.cpp.o.d -o CMakeFiles/BlackHoleSimulator.dir/src/Renderer.cpp.o -c /home/xorgy-cachy/cpp/projects/BlackHole/src/Renderer.cpp
+
+CMakeFiles/BlackHoleSimulator.dir/src/Renderer.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/BlackHoleSimulator.dir/src/Renderer.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/xorgy-cachy/cpp/projects/BlackHole/src/Renderer.cpp > CMakeFiles/BlackHoleSimulator.dir/src/Renderer.cpp.i
+
+CMakeFiles/BlackHoleSimulator.dir/src/Renderer.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/BlackHoleSimulator.dir/src/Renderer.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/xorgy-cachy/cpp/projects/BlackHole/src/Renderer.cpp -o CMakeFiles/BlackHoleSimulator.dir/src/Renderer.cpp.s
+
+CMakeFiles/BlackHoleSimulator.dir/src/Shader.cpp.o: CMakeFiles/BlackHoleSimulator.dir/flags.make
+CMakeFiles/BlackHoleSimulator.dir/src/Shader.cpp.o: /home/xorgy-cachy/cpp/projects/BlackHole/src/Shader.cpp
+CMakeFiles/BlackHoleSimulator.dir/src/Shader.cpp.o: CMakeFiles/BlackHoleSimulator.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/BlackHoleSimulator.dir/src/Shader.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BlackHoleSimulator.dir/src/Shader.cpp.o -MF CMakeFiles/BlackHoleSimulator.dir/src/Shader.cpp.o.d -o CMakeFiles/BlackHoleSimulator.dir/src/Shader.cpp.o -c /home/xorgy-cachy/cpp/projects/BlackHole/src/Shader.cpp
+
+CMakeFiles/BlackHoleSimulator.dir/src/Shader.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/BlackHoleSimulator.dir/src/Shader.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/xorgy-cachy/cpp/projects/BlackHole/src/Shader.cpp > CMakeFiles/BlackHoleSimulator.dir/src/Shader.cpp.i
+
+CMakeFiles/BlackHoleSimulator.dir/src/Shader.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/BlackHoleSimulator.dir/src/Shader.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/xorgy-cachy/cpp/projects/BlackHole/src/Shader.cpp -o CMakeFiles/BlackHoleSimulator.dir/src/Shader.cpp.s
+
 CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.o: CMakeFiles/BlackHoleSimulator.dir/flags.make
 CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.o: /home/xorgy-cachy/cpp/projects/BlackHole/src/Window.cpp
 CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.o: CMakeFiles/BlackHoleSimulator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.o -MF CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.o.d -o CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.o -c /home/xorgy-cachy/cpp/projects/BlackHole/src/Window.cpp
 
 CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.i: cmake_force
@@ -118,6 +146,8 @@ CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.s: cmake_force
 BlackHoleSimulator_OBJECTS = \
 "CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o" \
 "CMakeFiles/BlackHoleSimulator.dir/src/Application.cpp.o" \
+"CMakeFiles/BlackHoleSimulator.dir/src/Renderer.cpp.o" \
+"CMakeFiles/BlackHoleSimulator.dir/src/Shader.cpp.o" \
 "CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.o"
 
 # External object files for target BlackHoleSimulator
@@ -125,13 +155,15 @@ BlackHoleSimulator_EXTERNAL_OBJECTS =
 
 bin/BlackHoleSimulator: CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o
 bin/BlackHoleSimulator: CMakeFiles/BlackHoleSimulator.dir/src/Application.cpp.o
+bin/BlackHoleSimulator: CMakeFiles/BlackHoleSimulator.dir/src/Renderer.cpp.o
+bin/BlackHoleSimulator: CMakeFiles/BlackHoleSimulator.dir/src/Shader.cpp.o
 bin/BlackHoleSimulator: CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.o
 bin/BlackHoleSimulator: CMakeFiles/BlackHoleSimulator.dir/build.make
 bin/BlackHoleSimulator: CMakeFiles/BlackHoleSimulator.dir/compiler_depend.ts
 bin/BlackHoleSimulator: /usr/lib/libglfw.so.3.4
 bin/BlackHoleSimulator: libglad.a
 bin/BlackHoleSimulator: CMakeFiles/BlackHoleSimulator.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable bin/BlackHoleSimulator"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX executable bin/BlackHoleSimulator"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/BlackHoleSimulator.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

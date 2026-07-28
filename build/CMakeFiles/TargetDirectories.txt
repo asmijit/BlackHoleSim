@@ -1,4 +1,9 @@
 /home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/glad.dir
 /home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/BlackHoleSimulator.dir
+/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/BlackHoleSimulator_shaders.dir
 /home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/edit_cache.dir
 /home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/rebuild_cache.dir
+/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/list_install_components.dir
+/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/install.dir
+/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/install/local.dir
+/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/install/strip.dir
