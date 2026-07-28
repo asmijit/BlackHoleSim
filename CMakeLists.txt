@@ -21,6 +21,7 @@ target_include_directories(glad
 add_executable(${PROJECT_NAME}
     src/main.cpp
     src/Application.cpp
+    src/Mesh.cpp
     src/Renderer.cpp
     src/Shader.cpp
     src/Window.cpp

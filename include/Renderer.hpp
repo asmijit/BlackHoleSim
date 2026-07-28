@@ -1,5 +1,6 @@
 #pragma once
 
+#include "Mesh.hpp"
 #include "Shader.hpp"
 
 class Renderer
@@ -9,7 +10,6 @@ public:
     void render();
 
 private:
-    GLuint m_vao{};
-    GLuint m_vbo{};
+    Mesh m_triangle;
     Shader m_shader;
 };

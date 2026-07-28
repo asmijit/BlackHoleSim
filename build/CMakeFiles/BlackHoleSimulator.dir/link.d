@@ -4,6 +4,7 @@ bin/BlackHoleSimulator: \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o \
   CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o \
   CMakeFiles/BlackHoleSimulator.dir/src/Application.cpp.o \
+  CMakeFiles/BlackHoleSimulator.dir/src/Mesh.cpp.o \
   CMakeFiles/BlackHoleSimulator.dir/src/Renderer.cpp.o \
   CMakeFiles/BlackHoleSimulator.dir/src/Shader.cpp.o \
   CMakeFiles/BlackHoleSimulator.dir/src/Window.cpp.o \
@@ -66,6 +67,8 @@ bin/BlackHoleSimulator: \
 CMakeFiles/BlackHoleSimulator.dir/src/main.cpp.o:
 
 CMakeFiles/BlackHoleSimulator.dir/src/Application.cpp.o:
+
+CMakeFiles/BlackHoleSimulator.dir/src/Mesh.cpp.o:
 
 CMakeFiles/BlackHoleSimulator.dir/src/Renderer.cpp.o:
 
