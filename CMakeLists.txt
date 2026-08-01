@@ -8,6 +8,7 @@ project(
 )
 
 find_package(glfw3 3.3 REQUIRED)
+find_package(glm REQUIRED)
 
 add_library(glad STATIC
     third_party/glad/src/glad.c
@@ -21,6 +22,7 @@ target_include_directories(glad
 add_executable(${PROJECT_NAME}
     src/main.cpp
     src/Application.cpp
+    src/Camera.cpp
     src/Mesh.cpp
     src/Renderer.cpp
     src/Shader.cpp
@@ -38,6 +40,7 @@ target_link_libraries(${PROJECT_NAME}
     PRIVATE
         glfw
         glad
+        glm::glm
 )
 
 if(CMAKE_CXX_COMPILER_ID MATCHES "Clang|GNU")

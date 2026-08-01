@@ -17,7 +17,13 @@ void Window::create()
         return;
     }
 
-    m_window = glfwCreateWindow(800, 600, "Black Hole Simulator", nullptr, nullptr);
+    m_window = glfwCreateWindow(
+        m_width,
+        m_height,
+        "Black Hole Simulator",
+        nullptr,
+        nullptr
+    );
     
     if (!m_window)
     {
@@ -39,6 +45,30 @@ void Window::create()
 
         return;
     }
+
+    int framebufferWidth;
+    int framebufferHeight;
+
+    glfwGetFramebufferSize(
+        m_window,
+        &framebufferWidth,
+        &framebufferHeight
+    );
+
+    glViewport(
+        0,
+        0,
+        framebufferWidth,
+        framebufferHeight
+    );
+
+    glfwSetFramebufferSizeCallback(
+        m_window,
+        [](GLFWwindow*, int width, int height)
+        {
+            glViewport(0, 0, width, height);
+        }
+    );
 }
 
 void Window::destroy()
@@ -69,4 +99,30 @@ void Window::update()
     glfwSwapBuffers(m_window);
     glfwPollEvents();
 
+}
+
+int Window::width() const
+{
+    return m_width;
+}
+
+int Window::height() const
+{
+    return m_height;
+}
+
+int Window::framebufferWidth() const
+{
+    int width;
+    int height;
+    glfwGetFramebufferSize(m_window, &width, &height);
+    return width;
+}
+
+int Window::framebufferHeight() const
+{
+    int width;
+    int height;
+    glfwGetFramebufferSize(m_window, &width, &height);
+    return height;
 }

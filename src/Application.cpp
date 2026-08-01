@@ -15,7 +15,11 @@ int Application::run()
 
     while(!m_window.shouldClose())
     {
-        m_renderer.render();
+        m_renderer.render(
+            m_scene,
+            m_window.framebufferWidth(),
+            m_window.framebufferHeight()
+        );
         m_window.update();
     }
 

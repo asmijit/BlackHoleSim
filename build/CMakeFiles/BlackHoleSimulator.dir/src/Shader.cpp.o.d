@@ -117,12 +117,62 @@ CMakeFiles/BlackHoleSimulator.dir/src/Shader.cpp.o: \
  /home/xorgy-cachy/cpp/projects/BlackHole/third_party/glad/include/KHR/khrplatform.h \
  /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/include/stdint.h \
  /usr/include/stdint.h /usr/include/bits/stdint-uintn.h \
- /usr/include/bits/stdint-least.h /usr/include/c++/16.1.1/iostream \
- /usr/include/c++/16.1.1/ostream /usr/include/c++/16.1.1/bits/ostream.h \
- /usr/include/c++/16.1.1/ios /usr/include/c++/16.1.1/exception \
+ /usr/include/bits/stdint-least.h /usr/include/glm/vec3.hpp \
+ /usr/include/glm/ext/vector_bool3.hpp \
+ /usr/include/glm/detail/type_vec3.hpp \
+ /usr/include/glm/detail/qualifier.hpp /usr/include/glm/detail/setup.hpp \
+ /usr/include/c++/16.1.1/cassert /usr/include/assert.h \
+ /usr/include/glm/simd/platform.h /usr/include/c++/16.1.1/cstdint \
+ /usr/include/glm/detail/type_vec3.inl \
+ /usr/include/glm/detail/compute_vector_relational.hpp \
+ /usr/include/glm/detail/compute_vector_decl.hpp \
+ /usr/include/c++/16.1.1/functional \
+ /usr/include/c++/16.1.1/bits/refwrap.h \
+ /usr/include/c++/16.1.1/bits/std_function.h \
+ /usr/include/c++/16.1.1/typeinfo \
+ /usr/include/c++/16.1.1/bits/functexcept.h \
+ /usr/include/c++/16.1.1/unordered_map \
+ /usr/include/c++/16.1.1/bits/unordered_map.h \
+ /usr/include/c++/16.1.1/bits/hashtable.h \
+ /usr/include/c++/16.1.1/bits/hashtable_policy.h \
+ /usr/include/c++/16.1.1/ext/aligned_buffer.h \
+ /usr/include/c++/16.1.1/bits/enable_special_members.h \
+ /usr/include/c++/16.1.1/bits/node_handle.h \
+ /usr/include/c++/16.1.1/vector \
+ /usr/include/c++/16.1.1/bits/stl_uninitialized.h \
+ /usr/include/c++/16.1.1/bits/stl_vector.h \
+ /usr/include/c++/16.1.1/bits/stl_bvector.h \
+ /usr/include/c++/16.1.1/bits/vector.tcc /usr/include/c++/16.1.1/array \
+ /usr/include/c++/16.1.1/bits/binders.h \
+ /usr/include/glm/detail/_vectorize.hpp \
+ /usr/include/glm/ext/vector_bool3_precision.hpp \
+ /usr/include/glm/ext/vector_float3.hpp \
+ /usr/include/glm/ext/vector_float3_precision.hpp \
+ /usr/include/glm/ext/vector_double3.hpp \
+ /usr/include/glm/ext/vector_double3_precision.hpp \
+ /usr/include/glm/ext/vector_int3.hpp \
+ /usr/include/glm/ext/vector_int3_sized.hpp \
+ /usr/include/glm/ext/scalar_int_sized.hpp \
+ /usr/include/glm/detail/setup.hpp /usr/include/glm/ext/vector_uint3.hpp \
+ /usr/include/glm/ext/vector_uint3_sized.hpp \
+ /usr/include/glm/ext/scalar_uint_sized.hpp /usr/include/glm/vec2.hpp \
+ /usr/include/glm/ext/vector_bool2.hpp \
+ /usr/include/glm/detail/type_vec2.hpp \
+ /usr/include/glm/detail/type_vec2.inl \
+ /usr/include/glm/ext/vector_bool2_precision.hpp \
+ /usr/include/glm/ext/vector_float2.hpp \
+ /usr/include/glm/ext/vector_float2_precision.hpp \
+ /usr/include/glm/ext/vector_double2.hpp \
+ /usr/include/glm/ext/vector_double2_precision.hpp \
+ /usr/include/glm/ext/vector_int2.hpp \
+ /usr/include/glm/ext/vector_int2_sized.hpp \
+ /usr/include/glm/ext/vector_uint2.hpp \
+ /usr/include/glm/ext/vector_uint2_sized.hpp \
+ /usr/include/c++/16.1.1/iostream /usr/include/c++/16.1.1/ostream \
+ /usr/include/c++/16.1.1/bits/ostream.h /usr/include/c++/16.1.1/ios \
+ /usr/include/c++/16.1.1/exception \
  /usr/include/c++/16.1.1/bits/exception_ptr.h \
  /usr/include/c++/16.1.1/bits/cxxabi_init_exception.h \
- /usr/include/c++/16.1.1/typeinfo \
  /usr/include/c++/16.1.1/bits/nested_exception.h \
  /usr/include/c++/16.1.1/bits/ios_base.h \
  /usr/include/c++/16.1.1/ext/atomicity.h \
@@ -144,7 +194,6 @@ CMakeFiles/BlackHoleSimulator.dir/src/Shader.cpp.o: \
  /usr/include/c++/16.1.1/x86_64-pc-linux-gnu/bits/atomic_word.h \
  /usr/include/sys/single_threaded.h \
  /usr/include/c++/16.1.1/bits/locale_classes.h \
- /usr/include/c++/16.1.1/bits/functexcept.h \
  /usr/include/c++/16.1.1/bits/locale_classes.tcc \
  /usr/include/c++/16.1.1/system_error \
  /usr/include/c++/16.1.1/x86_64-pc-linux-gnu/bits/error_constants.h \
@@ -168,8 +217,4 @@ CMakeFiles/BlackHoleSimulator.dir/src/Shader.cpp.o: \
  /usr/include/c++/16.1.1/x86_64-pc-linux-gnu/bits/basic_file.h \
  /usr/include/c++/16.1.1/x86_64-pc-linux-gnu/bits/c++io.h \
  /usr/include/c++/16.1.1/bits/fstream.tcc /usr/include/c++/16.1.1/sstream \
- /usr/include/c++/16.1.1/bits/sstream.tcc /usr/include/c++/16.1.1/vector \
- /usr/include/c++/16.1.1/bits/stl_uninitialized.h \
- /usr/include/c++/16.1.1/bits/stl_vector.h \
- /usr/include/c++/16.1.1/bits/stl_bvector.h \
- /usr/include/c++/16.1.1/bits/vector.tcc
+ /usr/include/c++/16.1.1/bits/sstream.tcc

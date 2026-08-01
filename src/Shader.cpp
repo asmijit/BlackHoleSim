@@ -51,6 +51,7 @@ bool Shader::load(const std::string& vertexPath, const std::string& fragmentPath
             log.data()
         );
         std::cerr << "Vertex shader compilation failed:\n" << log.data() << "\n";
+        glDeleteShader(vertexShader);
         return false;
     }
 
@@ -79,6 +80,8 @@ bool Shader::load(const std::string& vertexPath, const std::string& fragmentPath
             log.data()
         );
         std::cerr << "Fragment shader compilation failed:\n" << log.data() << "\n";
+        glDeleteShader(vertexShader);
+        glDeleteShader(fragmentShader);
         return false;
     }
 
@@ -115,6 +118,9 @@ bool Shader::load(const std::string& vertexPath, const std::string& fragmentPath
                 << log.data()
                 << '\n';
 
+        glDeleteProgram(program);
+        glDeleteShader(vertexShader);
+        glDeleteShader(fragmentShader);
         return false;
     }
     m_programID = program;
@@ -126,4 +132,48 @@ bool Shader::load(const std::string& vertexPath, const std::string& fragmentPath
 void Shader::use() const
 {
     glUseProgram(m_programID);
+}
+
+void Shader::setFloat(const std::string& name, float value) const
+{
+    GLint location = glGetUniformLocation(m_programID, name.c_str());
+    if (location == -1)
+    {
+        std::cerr << "Warning: uniform '" << name << "' not found in shader program.\n";
+        return;
+    }
+    glUniform1f(location, value);
+}
+
+void Shader::setInt(const std::string& name, int value) const
+{
+    GLint location = glGetUniformLocation(m_programID, name.c_str());
+    if (location == -1)
+    {
+        std::cerr << "Warning: uniform '" << name << "' not found in shader program.\n";
+        return;
+    }
+    glUniform1i(location, value);
+}
+
+void Shader::setVec3(const std::string& name, const glm::vec3& value) const
+{
+    GLint location = glGetUniformLocation(m_programID, name.c_str());
+    if (location == -1)
+    {
+        std::cerr << "Warning: uniform '" << name << "' not found in shader program.\n";
+        return;
+    }
+    glUniform3fv(location, 1, &value[0]);
+}
+
+void Shader::setVec2(const std::string& name, const glm::vec2& value) const
+{
+    GLint location = glGetUniformLocation(m_programID, name.c_str());
+    if (location == -1)
+    {
+        std::cerr << "Warning: uniform '" << name << "' not found in shader program.\n";
+        return;
+    }
+    glUniform2fv(location, 1, &value[0]);
 }

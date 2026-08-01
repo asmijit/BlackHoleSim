@@ -20,9 +20,9 @@ events:
     names:
       - "uname"
     candidate_directories:
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
       - "/bin/"
@@ -31,16 +31,16 @@ events:
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
     searched_directories:
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/uname"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/uname"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/uname"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/uname"
       - "/usr/local/bin/uname"
     found: "/usr/bin/uname"
     search_context:
       ENV{PATH}:
-        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
@@ -79,9 +79,9 @@ events:
       - "make"
       - "smake"
     candidate_directories:
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
       - "/bin/"
@@ -90,9 +90,9 @@ events:
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
     searched_directories:
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gmake"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gmake"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/gmake"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gmake"
       - "/usr/local/bin/gmake"
       - "/usr/bin/gmake"
       - "/bin/gmake"
@@ -100,16 +100,16 @@ events:
       - "/usr/bin/site_perl/gmake"
       - "/usr/bin/vendor_perl/gmake"
       - "/usr/bin/core_perl/gmake"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/make"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/make"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/make"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/make"
       - "/usr/local/bin/make"
     found: "/usr/bin/make"
     search_context:
       ENV{PATH}:
-        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
@@ -146,9 +146,9 @@ events:
       - "icx"
       - "clang"
     candidate_directories:
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
       - "/bin/"
@@ -157,16 +157,16 @@ events:
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
     searched_directories:
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/cc"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/cc"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/cc"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/cc"
       - "/usr/local/bin/cc"
     found: "/usr/bin/cc"
     search_context:
       ENV{PATH}:
-        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
@@ -204,9 +204,9 @@ events:
     found: "/usr/share/cmake/Modules/CMakeCCompilerId.c.in"
     search_context:
       ENV{PATH}:
-        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
@@ -260,9 +260,9 @@ events:
       - "ar"
     candidate_directories:
       - "/usr/bin/"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/usr/local/bin/"
       - "/bin/"
       - "/usr/local/sbin/"
@@ -272,9 +272,9 @@ events:
     found: "/usr/bin/ar"
     search_context:
       ENV{PATH}:
-        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
@@ -306,9 +306,9 @@ events:
       - "ranlib"
     candidate_directories:
       - "/usr/bin/"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/usr/local/bin/"
       - "/bin/"
       - "/usr/local/sbin/"
@@ -318,9 +318,9 @@ events:
     found: "/usr/bin/ranlib"
     search_context:
       ENV{PATH}:
-        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
@@ -352,9 +352,9 @@ events:
       - "strip"
     candidate_directories:
       - "/usr/bin/"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/usr/local/bin/"
       - "/bin/"
       - "/usr/local/sbin/"
@@ -364,9 +364,9 @@ events:
     found: "/usr/bin/strip"
     search_context:
       ENV{PATH}:
-        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
@@ -398,9 +398,9 @@ events:
       - "ld"
     candidate_directories:
       - "/usr/bin/"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/usr/local/bin/"
       - "/bin/"
       - "/usr/local/sbin/"
@@ -410,9 +410,9 @@ events:
     found: "/usr/bin/ld"
     search_context:
       ENV{PATH}:
-        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
@@ -444,9 +444,9 @@ events:
       - "nm"
     candidate_directories:
       - "/usr/bin/"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/usr/local/bin/"
       - "/bin/"
       - "/usr/local/sbin/"
@@ -456,9 +456,9 @@ events:
     found: "/usr/bin/nm"
     search_context:
       ENV{PATH}:
-        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
@@ -490,9 +490,9 @@ events:
       - "objdump"
     candidate_directories:
       - "/usr/bin/"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/usr/local/bin/"
       - "/bin/"
       - "/usr/local/sbin/"
@@ -502,9 +502,9 @@ events:
     found: "/usr/bin/objdump"
     search_context:
       ENV{PATH}:
-        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
@@ -536,9 +536,9 @@ events:
       - "objcopy"
     candidate_directories:
       - "/usr/bin/"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/usr/local/bin/"
       - "/bin/"
       - "/usr/local/sbin/"
@@ -548,9 +548,9 @@ events:
     found: "/usr/bin/objcopy"
     search_context:
       ENV{PATH}:
-        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
@@ -582,9 +582,9 @@ events:
       - "readelf"
     candidate_directories:
       - "/usr/bin/"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/usr/local/bin/"
       - "/bin/"
       - "/usr/local/sbin/"
@@ -594,9 +594,9 @@ events:
     found: "/usr/bin/readelf"
     search_context:
       ENV{PATH}:
-        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
@@ -628,9 +628,9 @@ events:
       - "dlltool"
     candidate_directories:
       - "/usr/bin/"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/usr/local/bin/"
       - "/bin/"
       - "/usr/local/sbin/"
@@ -639,9 +639,9 @@ events:
       - "/usr/bin/core_perl/"
     searched_directories:
       - "/usr/bin/dlltool"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/dlltool"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/dlltool"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/dlltool"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/dlltool"
       - "/usr/local/bin/dlltool"
       - "/bin/dlltool"
       - "/usr/local/sbin/dlltool"
@@ -651,9 +651,9 @@ events:
     found: false
     search_context:
       ENV{PATH}:
-        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
@@ -685,9 +685,9 @@ events:
       - "addr2line"
     candidate_directories:
       - "/usr/bin/"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/usr/local/bin/"
       - "/bin/"
       - "/usr/local/sbin/"
@@ -697,9 +697,9 @@ events:
     found: "/usr/bin/addr2line"
     search_context:
       ENV{PATH}:
-        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
@@ -731,9 +731,9 @@ events:
       - "tapi"
     candidate_directories:
       - "/usr/bin/"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/usr/local/bin/"
       - "/bin/"
       - "/usr/local/sbin/"
@@ -742,9 +742,9 @@ events:
       - "/usr/bin/core_perl/"
     searched_directories:
       - "/usr/bin/tapi"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/tapi"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/tapi"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/tapi"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/tapi"
       - "/usr/local/bin/tapi"
       - "/bin/tapi"
       - "/usr/local/sbin/tapi"
@@ -754,9 +754,9 @@ events:
     found: false
     search_context:
       ENV{PATH}:
-        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
@@ -791,9 +791,9 @@ events:
       - "gcc-ar"
     candidate_directories:
       - "/usr/bin/"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/usr/local/bin/"
       - "/bin/"
       - "/usr/local/sbin/"
@@ -802,9 +802,9 @@ events:
       - "/usr/bin/core_perl/"
     searched_directories:
       - "/usr/bin/gcc-ar-16.1"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ar-16.1"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16.1"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ar-16.1"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ar-16.1"
       - "/usr/local/bin/gcc-ar-16.1"
       - "/bin/gcc-ar-16.1"
       - "/usr/local/sbin/gcc-ar-16.1"
@@ -812,9 +812,9 @@ events:
       - "/usr/bin/vendor_perl/gcc-ar-16.1"
       - "/usr/bin/core_perl/gcc-ar-16.1"
       - "/usr/bin/gcc-ar-16"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ar-16"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ar-16"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ar-16"
       - "/usr/local/bin/gcc-ar-16"
       - "/bin/gcc-ar-16"
       - "/usr/local/sbin/gcc-ar-16"
@@ -822,9 +822,9 @@ events:
       - "/usr/bin/vendor_perl/gcc-ar-16"
       - "/usr/bin/core_perl/gcc-ar-16"
       - "/usr/bin/gcc-ar16"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ar16"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar16"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ar16"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ar16"
       - "/usr/local/bin/gcc-ar16"
       - "/bin/gcc-ar16"
       - "/usr/local/sbin/gcc-ar16"
@@ -834,9 +834,9 @@ events:
     found: "/usr/bin/gcc-ar"
     search_context:
       ENV{PATH}:
-        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
@@ -871,9 +871,9 @@ events:
       - "gcc-ranlib"
     candidate_directories:
       - "/usr/bin/"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/usr/local/bin/"
       - "/bin/"
       - "/usr/local/sbin/"
@@ -882,9 +882,9 @@ events:
       - "/usr/bin/core_perl/"
     searched_directories:
       - "/usr/bin/gcc-ranlib-16.1"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ranlib-16.1"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16.1"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ranlib-16.1"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ranlib-16.1"
       - "/usr/local/bin/gcc-ranlib-16.1"
       - "/bin/gcc-ranlib-16.1"
       - "/usr/local/sbin/gcc-ranlib-16.1"
@@ -892,9 +892,9 @@ events:
       - "/usr/bin/vendor_perl/gcc-ranlib-16.1"
       - "/usr/bin/core_perl/gcc-ranlib-16.1"
       - "/usr/bin/gcc-ranlib-16"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ranlib-16"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ranlib-16"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ranlib-16"
       - "/usr/local/bin/gcc-ranlib-16"
       - "/bin/gcc-ranlib-16"
       - "/usr/local/sbin/gcc-ranlib-16"
@@ -902,9 +902,9 @@ events:
       - "/usr/bin/vendor_perl/gcc-ranlib-16"
       - "/usr/bin/core_perl/gcc-ranlib-16"
       - "/usr/bin/gcc-ranlib16"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ranlib16"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib16"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ranlib16"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ranlib16"
       - "/usr/local/bin/gcc-ranlib16"
       - "/bin/gcc-ranlib16"
       - "/usr/local/sbin/gcc-ranlib16"
@@ -914,9 +914,9 @@ events:
     found: "/usr/bin/gcc-ranlib"
     search_context:
       ENV{PATH}:
-        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
@@ -960,9 +960,9 @@ events:
     found: "/usr/bin/c++"
     search_context:
       ENV{PATH}:
-        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
@@ -1000,9 +1000,9 @@ events:
     found: "/usr/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
     search_context:
       ENV{PATH}:
-        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
@@ -1059,9 +1059,9 @@ events:
       - "gcc-ar"
     candidate_directories:
       - "/usr/bin/"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/usr/local/bin/"
       - "/bin/"
       - "/usr/local/sbin/"
@@ -1070,9 +1070,9 @@ events:
       - "/usr/bin/core_perl/"
     searched_directories:
       - "/usr/bin/gcc-ar-16.1"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ar-16.1"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16.1"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ar-16.1"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ar-16.1"
       - "/usr/local/bin/gcc-ar-16.1"
       - "/bin/gcc-ar-16.1"
       - "/usr/local/sbin/gcc-ar-16.1"
@@ -1080,9 +1080,9 @@ events:
       - "/usr/bin/vendor_perl/gcc-ar-16.1"
       - "/usr/bin/core_perl/gcc-ar-16.1"
       - "/usr/bin/gcc-ar-16"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ar-16"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ar-16"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ar-16"
       - "/usr/local/bin/gcc-ar-16"
       - "/bin/gcc-ar-16"
       - "/usr/local/sbin/gcc-ar-16"
@@ -1090,9 +1090,9 @@ events:
       - "/usr/bin/vendor_perl/gcc-ar-16"
       - "/usr/bin/core_perl/gcc-ar-16"
       - "/usr/bin/gcc-ar16"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ar16"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar16"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ar16"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ar16"
       - "/usr/local/bin/gcc-ar16"
       - "/bin/gcc-ar16"
       - "/usr/local/sbin/gcc-ar16"
@@ -1102,9 +1102,9 @@ events:
     found: "/usr/bin/gcc-ar"
     search_context:
       ENV{PATH}:
-        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
@@ -1139,9 +1139,9 @@ events:
       - "gcc-ranlib"
     candidate_directories:
       - "/usr/bin/"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
       - "/usr/local/bin/"
       - "/bin/"
       - "/usr/local/sbin/"
@@ -1150,9 +1150,9 @@ events:
       - "/usr/bin/core_perl/"
     searched_directories:
       - "/usr/bin/gcc-ranlib-16.1"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ranlib-16.1"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16.1"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ranlib-16.1"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ranlib-16.1"
       - "/usr/local/bin/gcc-ranlib-16.1"
       - "/bin/gcc-ranlib-16.1"
       - "/usr/local/sbin/gcc-ranlib-16.1"
@@ -1160,9 +1160,9 @@ events:
       - "/usr/bin/vendor_perl/gcc-ranlib-16.1"
       - "/usr/bin/core_perl/gcc-ranlib-16.1"
       - "/usr/bin/gcc-ranlib-16"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ranlib-16"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ranlib-16"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ranlib-16"
       - "/usr/local/bin/gcc-ranlib-16"
       - "/bin/gcc-ranlib-16"
       - "/usr/local/sbin/gcc-ranlib-16"
@@ -1170,9 +1170,9 @@ events:
       - "/usr/bin/vendor_perl/gcc-ranlib-16"
       - "/usr/bin/core_perl/gcc-ranlib-16"
       - "/usr/bin/gcc-ranlib16"
-      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ranlib16"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib16"
       - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ranlib16"
+      - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/gcc-ranlib16"
       - "/usr/local/bin/gcc-ranlib16"
       - "/bin/gcc-ranlib16"
       - "/usr/local/sbin/gcc-ranlib16"
@@ -1182,9 +1182,9 @@ events:
     found: "/usr/bin/gcc-ranlib"
     search_context:
       ENV{PATH}:
-        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
@@ -1204,8 +1204,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-3quEgx"
-      binary: "/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-3quEgx"
+      source: "/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-oqZZr2"
+      binary: "/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-oqZZr2"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: ""
@@ -1215,13 +1215,13 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-3quEgx'
+        Change Dir: '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-oqZZr2'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_50185/fast
-        /usr/bin/make  -f CMakeFiles/cmTC_50185.dir/build.make CMakeFiles/cmTC_50185.dir/build
-        make[1]: Entering directory '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-3quEgx'
-        Building C object CMakeFiles/cmTC_50185.dir/CMakeCCompilerABI.c.o
-        /usr/bin/cc   -v -o CMakeFiles/cmTC_50185.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_a2a68/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_a2a68.dir/build.make CMakeFiles/cmTC_a2a68.dir/build
+        make[1]: Entering directory '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-oqZZr2'
+        Building C object CMakeFiles/cmTC_a2a68.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_a2a68.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         Target: x86_64-pc-linux-gnu
@@ -1229,8 +1229,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 16.1.1 20260430 (GCC) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_50185.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_50185.dir/'
-         /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_50185.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/ccTTZf0r.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a2a68.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a2a68.dir/'
+         /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_a2a68.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/ccno3hq3.s
         GNU C23 (GCC) version 16.1.1 20260430 (x86_64-pc-linux-gnu)
         	compiled by GNU C version 16.1.1 20260430, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.27-GMP
         
@@ -1244,14 +1244,14 @@ events:
          /usr/include
         End of search list.
         Compiler executable checksum: 8e30ce17ad1eefe3f15199dda02dd603
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_50185.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_50185.dir/'
-         as -v --64 -o CMakeFiles/cmTC_50185.dir/CMakeCCompilerABI.c.o /tmp/ccTTZf0r.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a2a68.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a2a68.dir/'
+         as -v --64 -o CMakeFiles/cmTC_a2a68.dir/CMakeCCompilerABI.c.o /tmp/ccno3hq3.s
         GNU assembler version 2.46.0 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.46.0
         COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_50185.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_50185.dir/CMakeCCompilerABI.c.'
-        Linking C executable cmTC_50185
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_50185.dir/link.txt --verbose=1
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a2a68.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a2a68.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_a2a68
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a2a68.dir/link.txt --verbose=1
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper
@@ -1262,14 +1262,14 @@ events:
         gcc version 16.1.1 20260430 (GCC) 
         COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_50185' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_50185.'
-         /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccb5PFgT.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_50185 /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_50185.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_a2a68' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_a2a68.'
+         /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccI0WSYO.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_a2a68 /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_a2a68.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crtn.o
         collect2 version 16.1.1 20260430
-        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccb5PFgT.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_50185 /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_50185.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crtn.o
+        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccI0WSYO.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_a2a68 /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_a2a68.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crtn.o
         GNU ld (GNU Binutils) 2.46.0
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_50185' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_50185.'
-        /usr/bin/cc  -v -Wl,-v CMakeFiles/cmTC_50185.dir/CMakeCCompilerABI.c.o -o cmTC_50185
-        make[1]: Leaving directory '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-3quEgx'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_a2a68' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_a2a68.'
+        /usr/bin/cc  -v -Wl,-v CMakeFiles/cmTC_a2a68.dir/CMakeCCompilerABI.c.o -o cmTC_a2a68
+        make[1]: Leaving directory '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-oqZZr2'
         
       exitCode: 0
   -
@@ -1302,13 +1302,13 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-3quEgx']
+        ignore line: [Change Dir: '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-oqZZr2']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_50185/fast]
-        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_50185.dir/build.make CMakeFiles/cmTC_50185.dir/build]
-        ignore line: [make[1]: Entering directory '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-3quEgx']
-        ignore line: [Building C object CMakeFiles/cmTC_50185.dir/CMakeCCompilerABI.c.o]
-        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_50185.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_a2a68/fast]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_a2a68.dir/build.make CMakeFiles/cmTC_a2a68.dir/build]
+        ignore line: [make[1]: Entering directory '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-oqZZr2']
+        ignore line: [Building C object CMakeFiles/cmTC_a2a68.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_a2a68.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [Target: x86_64-pc-linux-gnu]
@@ -1316,8 +1316,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 16.1.1 20260430 (GCC) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_50185.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_50185.dir/']
-        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_50185.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/ccTTZf0r.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a2a68.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a2a68.dir/']
+        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_a2a68.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/ccno3hq3.s]
         ignore line: [GNU C23 (GCC) version 16.1.1 20260430 (x86_64-pc-linux-gnu)]
         ignore line: [	compiled by GNU C version 16.1.1 20260430  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.27-GMP]
         ignore line: []
@@ -1331,14 +1331,14 @@ events:
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 8e30ce17ad1eefe3f15199dda02dd603]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_50185.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_50185.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_50185.dir/CMakeCCompilerABI.c.o /tmp/ccTTZf0r.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a2a68.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a2a68.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_a2a68.dir/CMakeCCompilerABI.c.o /tmp/ccno3hq3.s]
         ignore line: [GNU assembler version 2.46.0 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.46.0]
         ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_50185.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_50185.dir/CMakeCCompilerABI.c.']
-        ignore line: [Linking C executable cmTC_50185]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_50185.dir/link.txt --verbose=1]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a2a68.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a2a68.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_a2a68]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a2a68.dir/link.txt --verbose=1]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper]
@@ -1349,13 +1349,13 @@ events:
         ignore line: [gcc version 16.1.1 20260430 (GCC) ]
         ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_50185' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_50185.']
-        link line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccb5PFgT.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_50185 /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_50185.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crtn.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_a2a68' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_a2a68.']
+        link line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccI0WSYO.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_a2a68 /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_a2a68.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crtn.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/ccb5PFgT.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccI0WSYO.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s_asneeded] ==> ignore
           arg [-plugin-opt=-pass-through=-latomic_asneeded] ==> ignore
@@ -1371,7 +1371,7 @@ events:
           arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
           arg [-pie] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_50185] ==> ignore
+          arg [cmTC_a2a68] ==> ignore
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o]
@@ -1383,7 +1383,7 @@ events:
           arg [-L/lib] ==> dir [/lib]
           arg [-L/usr/lib] ==> dir [/usr/lib]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_50185.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [CMakeFiles/cmTC_a2a68.dir/CMakeCCompilerABI.c.o] ==> ignore
           arg [-lgcc] ==> lib [gcc]
           arg [-lgcc_s_asneeded] ==> lib [gcc_s_asneeded]
           arg [-latomic_asneeded] ==> lib [atomic_asneeded]
@@ -1393,7 +1393,7 @@ events:
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtendS.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crtn.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crtn.o]
         ignore line: [collect2 version 16.1.1 20260430]
-        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccb5PFgT.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_50185 /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_50185.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crtn.o]
+        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccI0WSYO.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_a2a68 /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_a2a68.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crtn.o]
         linker tool for 'C': /usr/bin/ld
         collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o] ==> [/usr/lib/Scrt1.o]
         collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o] ==> [/usr/lib/crti.o]
@@ -1430,8 +1430,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-PYyONu"
-      binary: "/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-PYyONu"
+      source: "/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-ReOAlb"
+      binary: "/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-ReOAlb"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1442,13 +1442,13 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-PYyONu'
+        Change Dir: '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-ReOAlb'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_9b0b4/fast
-        /usr/bin/make  -f CMakeFiles/cmTC_9b0b4.dir/build.make CMakeFiles/cmTC_9b0b4.dir/build
-        make[1]: Entering directory '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-PYyONu'
-        Building CXX object CMakeFiles/cmTC_9b0b4.dir/CMakeCXXCompilerABI.cpp.o
-        /usr/bin/c++   -v -o CMakeFiles/cmTC_9b0b4.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_584ee/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_584ee.dir/build.make CMakeFiles/cmTC_584ee.dir/build
+        make[1]: Entering directory '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-ReOAlb'
+        Building CXX object CMakeFiles/cmTC_584ee.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_584ee.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         Target: x86_64-pc-linux-gnu
@@ -1456,8 +1456,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 16.1.1 20260430 (GCC) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_9b0b4.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9b0b4.dir/'
-         /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_9b0b4.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccycoCUz.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_584ee.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_584ee.dir/'
+         /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_584ee.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccVxTDwz.s
         GNU C++20 (GCC) version 16.1.1 20260430 (x86_64-pc-linux-gnu)
         	compiled by GNU C version 16.1.1 20260430, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.27-GMP
         
@@ -1474,14 +1474,14 @@ events:
          /usr/include
         End of search list.
         Compiler executable checksum: 01fb603e66dcb466f7fe3398b5ee0e67
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_9b0b4.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9b0b4.dir/'
-         as -v --64 -o CMakeFiles/cmTC_9b0b4.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccycoCUz.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_584ee.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_584ee.dir/'
+         as -v --64 -o CMakeFiles/cmTC_584ee.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccVxTDwz.s
         GNU assembler version 2.46.0 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.46.0
         COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_9b0b4.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9b0b4.dir/CMakeCXXCompilerABI.cpp.'
-        Linking CXX executable cmTC_9b0b4
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9b0b4.dir/link.txt --verbose=1
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_584ee.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_584ee.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_584ee
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_584ee.dir/link.txt --verbose=1
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper
@@ -1492,14 +1492,14 @@ events:
         gcc version 16.1.1 20260430 (GCC) 
         COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_9b0b4' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_9b0b4.'
-         /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccviwVq8.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_9b0b4 /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_9b0b4.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_584ee' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_584ee.'
+         /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccW6u0kf.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_584ee /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_584ee.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crtn.o
         collect2 version 16.1.1 20260430
-        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccviwVq8.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_9b0b4 /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_9b0b4.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crtn.o
+        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccW6u0kf.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_584ee /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_584ee.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crtn.o
         GNU ld (GNU Binutils) 2.46.0
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_9b0b4' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_9b0b4.'
-        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_9b0b4.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_9b0b4
-        make[1]: Leaving directory '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-PYyONu'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_584ee' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_584ee.'
+        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_584ee.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_584ee
+        make[1]: Leaving directory '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-ReOAlb'
         
       exitCode: 0
   -
@@ -1538,13 +1538,13 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-PYyONu']
+        ignore line: [Change Dir: '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-ReOAlb']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_9b0b4/fast]
-        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_9b0b4.dir/build.make CMakeFiles/cmTC_9b0b4.dir/build]
-        ignore line: [make[1]: Entering directory '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-PYyONu']
-        ignore line: [Building CXX object CMakeFiles/cmTC_9b0b4.dir/CMakeCXXCompilerABI.cpp.o]
-        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_9b0b4.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_584ee/fast]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_584ee.dir/build.make CMakeFiles/cmTC_584ee.dir/build]
+        ignore line: [make[1]: Entering directory '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-ReOAlb']
+        ignore line: [Building CXX object CMakeFiles/cmTC_584ee.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_584ee.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [Target: x86_64-pc-linux-gnu]
@@ -1552,8 +1552,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 16.1.1 20260430 (GCC) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_9b0b4.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9b0b4.dir/']
-        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_9b0b4.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccycoCUz.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_584ee.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_584ee.dir/']
+        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_584ee.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccVxTDwz.s]
         ignore line: [GNU C++20 (GCC) version 16.1.1 20260430 (x86_64-pc-linux-gnu)]
         ignore line: [	compiled by GNU C version 16.1.1 20260430  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.27-GMP]
         ignore line: []
@@ -1570,14 +1570,14 @@ events:
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 01fb603e66dcb466f7fe3398b5ee0e67]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_9b0b4.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9b0b4.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_9b0b4.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccycoCUz.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_584ee.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_584ee.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_584ee.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccVxTDwz.s]
         ignore line: [GNU assembler version 2.46.0 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.46.0]
         ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_9b0b4.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9b0b4.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [Linking CXX executable cmTC_9b0b4]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9b0b4.dir/link.txt --verbose=1]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_584ee.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_584ee.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_584ee]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_584ee.dir/link.txt --verbose=1]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper]
@@ -1588,13 +1588,13 @@ events:
         ignore line: [gcc version 16.1.1 20260430 (GCC) ]
         ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_9b0b4' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_9b0b4.']
-        link line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccviwVq8.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_9b0b4 /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_9b0b4.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crtn.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_584ee' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_584ee.']
+        link line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccW6u0kf.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_584ee /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_584ee.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crtn.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/ccviwVq8.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccW6u0kf.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-latomic_asneeded] ==> ignore
@@ -1610,7 +1610,7 @@ events:
           arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
           arg [-pie] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_9b0b4] ==> ignore
+          arg [cmTC_584ee] ==> ignore
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o]
@@ -1622,7 +1622,7 @@ events:
           arg [-L/lib] ==> dir [/lib]
           arg [-L/usr/lib] ==> dir [/usr/lib]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_9b0b4.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_584ee.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lstdc++] ==> lib [stdc++]
           arg [-lm] ==> lib [m]
           arg [-lgcc_s] ==> lib [gcc_s]
@@ -1634,7 +1634,7 @@ events:
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtendS.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crtn.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crtn.o]
         ignore line: [collect2 version 16.1.1 20260430]
-        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccviwVq8.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_9b0b4 /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_9b0b4.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crtn.o]
+        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccW6u0kf.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_584ee /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_584ee.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crtn.o]
         linker tool for 'CXX': /usr/bin/ld
         collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o] ==> [/usr/lib/Scrt1.o]
         collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o] ==> [/usr/lib/crti.o]
@@ -1676,8 +1676,8 @@ events:
     checks:
       - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
     directories:
-      source: "/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-3e6d9e"
-      binary: "/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-3e6d9e"
+      source: "/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-GriyIA"
+      binary: "/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-GriyIA"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: ""
@@ -1687,17 +1687,17 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-3e6d9e'
+        Change Dir: '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-GriyIA'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_98b3e/fast
-        /usr/bin/make  -f CMakeFiles/cmTC_98b3e.dir/build.make CMakeFiles/cmTC_98b3e.dir/build
-        make[1]: Entering directory '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-3e6d9e'
-        Building C object CMakeFiles/cmTC_98b3e.dir/src.c.o
-        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_98b3e.dir/src.c.o -c /home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-3e6d9e/src.c
-        Linking C executable cmTC_98b3e
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_98b3e.dir/link.txt --verbose=1
-        /usr/bin/cc CMakeFiles/cmTC_98b3e.dir/src.c.o -o cmTC_98b3e
-        make[1]: Leaving directory '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-3e6d9e'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_04b93/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_04b93.dir/build.make CMakeFiles/cmTC_04b93.dir/build
+        make[1]: Entering directory '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-GriyIA'
+        Building C object CMakeFiles/cmTC_04b93.dir/src.c.o
+        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_04b93.dir/src.c.o -c /home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-GriyIA/src.c
+        Linking C executable cmTC_04b93
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_04b93.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_04b93.dir/src.c.o -o cmTC_04b93
+        make[1]: Leaving directory '/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/CMakeScratch/TryCompile-GriyIA'
         
       exitCode: 0
   -
@@ -1757,22 +1757,6 @@ events:
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/glfw3Config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/glfw3-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/lib/cps/glfw3.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/share/cps/glfw3.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
         path: "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/glfw3Config.cmake"
         mode: "config"
         reason: "no_exist"
@@ -1802,6 +1786,22 @@ events:
         reason: "no_exist"
       -
         path: "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/share/cps/glfw3.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/glfw3Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/glfw3-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/lib/cps/glfw3.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/share/cps/glfw3.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -1842,9 +1842,172 @@ events:
       version: "3.4.0"
     search_context:
       ENV{PATH}:
+        - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/sbin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "CMakeLists.txt:11 (find_package)"
+    name: "glm"
+    configs:
+      -
+        filename: "glm.cps"
+        kind: "cps"
+      -
+        filename: "glmConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "glm-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "glm"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/pkgRedirects/glmConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/pkgRedirects/glm-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/pkgRedirects/lib/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/xorgy-cachy/cpp/projects/BlackHole/build/CMakeFiles/pkgRedirects/share/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/glmConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/glm-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/lib/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/share/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/glmConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/glm-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/lib/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/share/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/glmConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/glm-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/lib/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/share/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/usr/local/glmConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/local/glm-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/local/lib/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/usr/local/share/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/usr/glmConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/glm-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/usr/share/cps/glm.cps"
+        mode: "cps"
+        reason: "no_exist"
+    found:
+      path: "/usr/lib/cmake/glm/glmConfig.cmake"
+      mode: "config"
+      version: "1.0.3"
+    search_context:
+      ENV{PATH}:
+        - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/home/xorgy-cachy/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
