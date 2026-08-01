@@ -12,7 +12,7 @@ private:
 public:
     Window();
 
-    void create();
+    bool create();
     void destroy();
     bool shouldClose() const;
     void update();
@@ -20,4 +20,5 @@ public:
     int height() const;
     int framebufferWidth() const;
     int framebufferHeight() const;
+    GLFWwindow* nativeHandle() const;
 };

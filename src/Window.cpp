@@ -7,14 +7,14 @@ Window::Window()
     std::cout<<"Window constructor called...\n";
 }
 
-void Window::create()
+bool Window::create()
 {
     std::cout<<"Creating window...\n";
     
     if(!glfwInit())
     {
         std::cout<<"Failed to initialize GLFW...\n";
-        return;
+        return false;
     }
 
     m_window = glfwCreateWindow(
@@ -30,7 +30,7 @@ void Window::create()
         std::cout << "Failed to create window.\n";
         m_window = nullptr;
         glfwTerminate();
-        return;
+        return false;
     }
 
     glfwMakeContextCurrent(m_window);
@@ -43,7 +43,7 @@ void Window::create()
         m_window = nullptr;
         glfwTerminate();
 
-        return;
+        return false;
     }
 
     int framebufferWidth;
@@ -69,6 +69,8 @@ void Window::create()
             glViewport(0, 0, width, height);
         }
     );
+
+    return true;
 }
 
 void Window::destroy()
@@ -125,4 +127,9 @@ int Window::framebufferHeight() const
     int height;
     glfwGetFramebufferSize(m_window, &width, &height);
     return height;
+}
+
+GLFWwindow* Window::nativeHandle() const
+{
+    return m_window;
 }

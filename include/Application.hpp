@@ -9,6 +9,9 @@ private:
     Window m_window;
     Renderer m_renderer;
     Scene m_scene;
+
+    void updateScene(float deltaTime);
+
 public:
     int run();
 };

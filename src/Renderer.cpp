@@ -16,6 +16,18 @@ void Renderer::uploadCamera(const Scene& scene, int width, int height)
         "uCameraPosition",
         scene.camera.position()
     );
+    m_shader.setVec3(
+        "uCameraForward",
+        scene.camera.forward()
+    );
+    m_shader.setVec3(
+        "uCameraRight",
+        scene.camera.right()
+    );
+    m_shader.setVec3(
+        "uCameraUp",
+        scene.camera.up()
+    );
 
     m_shader.setVec2(
         "uResolution",
@@ -40,6 +52,10 @@ void Renderer::uploadSimulation(const Scene& scene)
         "uStepSize",
         scene.simulation.stepSize
     );
+    m_shader.setFloat(
+        "uGravityStrength",
+        scene.simulation.gravityStrength
+    );
     m_shader.setInt(
         "uMaxSteps",
         scene.simulation.maxSteps
@@ -61,6 +77,10 @@ void Renderer::render(const Scene& scene, int width, int height)
 
 void Renderer::uploadBlackHole(const Scene& scene)
 {
+    m_shader.setVec3(
+        "uBlackHolePosition",
+        scene.blackHole.position
+    );
     m_shader.setFloat(
         "uBlackHoleMass",
         scene.blackHole.mass
@@ -72,5 +92,17 @@ void Renderer::uploadBlackHole(const Scene& scene)
     m_shader.setFloat(
         "uInfluenceRadius",
         scene.blackHole.influenceRadius
+    );
+    m_shader.setFloat(
+        "uDiskInnerRadius",
+        scene.blackHole.diskInnerRadius
+    );
+    m_shader.setFloat(
+        "uDiskOuterRadius",
+        scene.blackHole.diskOuterRadius
+    );
+    m_shader.setFloat(
+        "uDiskHalfThickness",
+        scene.blackHole.diskHalfThickness
     );
 }
