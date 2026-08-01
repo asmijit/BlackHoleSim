@@ -8,8 +8,7 @@ private:
     GLuint m_vao{};
     GLuint m_vbo{};
     GLsizei m_vertexCount{};
-    int m_width{};
-    int m_height{};
+
 public:
     bool create();
     void draw() const;

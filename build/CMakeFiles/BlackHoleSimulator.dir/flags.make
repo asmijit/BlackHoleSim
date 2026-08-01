@@ -6,5 +6,5 @@ CXX_DEFINES =
 
 CXX_INCLUDES = -I/home/xorgy-cachy/cpp/projects/BlackHole/include -I/home/xorgy-cachy/cpp/projects/BlackHole/third_party/glad/include
 
-CXX_FLAGS = -g -Wall -Wextra -Wpedantic -Wconversion -Wshadow
+CXX_FLAGS = -O3 -DNDEBUG -Wall -Wextra -Wpedantic -Wconversion -Wshadow
 

@@ -6,5 +6,5 @@ C_DEFINES =
 
 C_INCLUDES = -I/home/xorgy-cachy/cpp/projects/BlackHole/third_party/glad/include
 
-C_FLAGS = -g
+C_FLAGS = -O3 -DNDEBUG
 

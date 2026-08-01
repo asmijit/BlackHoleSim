@@ -1,30 +1,73 @@
 # Black Hole Simulator
 
-A real-time, GPU fragment-shader black-hole visualizer. It uses a normalized, Newtonian-inspired gravitational field with midpoint (RK2) ray integration; it is a visual simulation, not a full general-relativistic Schwarzschild solver.
+A compact real-time black-hole visualizer written in C++20, GLFW, GLM, and OpenGL. A fragment shader traces each camera ray through a normalized, Newtonian-inspired gravity field using midpoint (RK2) integration.
 
-The renderer includes:
+It renders:
 
 - event-horizon capture;
-- gravitational deflection of background stars and a reference grid;
+- deflected stars and a faint celestial grid, making lensing visible;
 - an equatorial accretion disk;
-- scene-driven black-hole and integration parameters.
+- an orbit camera controlled at runtime.
+
+> This is an educational visual simulation, not a numerically accurate general-relativistic Schwarzschild solver.
+
+## Requirements
+
+- CMake 3.20 or newer
+- A C++20 compiler
+- GLFW development package
+- GLM development package
+- An OpenGL 4.6-capable graphics driver
+
+For Debian/Ubuntu-based systems:
+
+```bash
+sudo apt install cmake g++ libglfw3-dev libglm-dev
+```
 
 ## Build and run
 
 ```bash
-cmake -S . -B build -DCMAKE_BUILD_TYPE=Debug
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build --parallel
 cd build/bin
 ./BlackHoleSimulator
 ```
 
-The project needs development packages for GLFW and GLM. The build output includes the required shader files in `build/bin/shaders`.
+Run the executable from `build/bin`: the build copies `shaders/triangle.vert` and `shaders/triangle.frag` into that directory automatically.
 
 ## Controls
 
-- Arrow keys: orbit around the black hole
-- Q / E: zoom in / out
-- R: reset the camera
-- Escape: quit
+| Key | Action |
+| --- | --- |
+| Arrow keys | Orbit around the black hole |
+| Q / E | Zoom in / out |
+| R | Reset the camera |
+| Escape | Quit |
 
-Simulation defaults are in `include/BlackHole.hpp` and `include/SimulationSettings.hpp`.
+## Project layout
+
+| Path | Purpose |
+| --- | --- |
+| `include/` | Small engine and scene interfaces |
+| `src/` | Application loop, camera, window, shader, mesh, and renderer implementations |
+| `shaders/triangle.vert` | Full-screen quad vertex shader |
+| `shaders/triangle.frag` | Ray generation, midpoint integration, sky, and disk rendering |
+| `third_party/glad/` | Vendored OpenGL loader |
+
+## Rendering pipeline
+
+1. `Application` updates the orbit camera and passes the `Scene` to `Renderer`.
+2. `Renderer` uploads camera, black-hole, and integration values as shader uniforms.
+3. The fragment shader generates a ray for each pixel.
+4. The ray is integrated until it reaches the event horizon, intersects the disk, escapes, or uses its step budget.
+5. The shader renders black, disk emission, or the lensed star environment accordingly.
+
+## Tuning the simulation
+
+Defaults are deliberately kept in ordinary scene structs:
+
+- `include/BlackHole.hpp`: mass, horizon radius, influence radius, and disk dimensions.
+- `include/SimulationSettings.hpp`: gravity scale, integration step size, and maximum steps.
+
+Higher step counts improve the ray path at a GPU cost. Keep `stepSize` small enough that rays do not jump across the event horizon or accretion disk.
