@@ -15,6 +15,7 @@ public:
                 const glm::vec3& value) const;
     void setVec2(const std::string& name,
              const glm::vec2& value) const;
+             
 private:
     GLuint m_programID{};
     std::string readFile(const std::string& path) const;

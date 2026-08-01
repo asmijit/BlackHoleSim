@@ -5,10 +5,11 @@ uniform vec3 uCameraPosition;
 uniform vec2 uResolution;
 uniform float uVerticalFov;
 uniform float uGravitationalConstant;
-//uniform float uSpeedOfLight;
 uniform float uBlackHoleMass;
 uniform float uStepSize;
 uniform int uMaxSteps;
+uniform float uEventHorizonRadius;
+uniform float uInfluenceRadius;
 
 struct RayState
 {
@@ -18,13 +19,6 @@ struct RayState
     bool captured;
     int steps;
 };
-
-// float schwarzschildRadius()
-// {
-//     return
-//         2.0 * uGravitationalConstant * uBlackHoleMass /
-//         (uSpeedOfLight * uSpeedOfLight);
-// }
 
 vec3 generatePrimaryRay()
 {
@@ -42,15 +36,15 @@ vec3 generatePrimaryRay()
     );
 }
 
-vec3 computeAcceleration(vec3 position)
+vec3 computeMomentumDerivative(vec3 position)
 {
-    float r = length(position);
+    float radius = length(position);
 
     return
         -uGravitationalConstant *
         uBlackHoleMass *
         position /
-        (r * r * r);
+        (radius * radius * radius);
 }
 
 RayState integrateRay(vec3 origin, vec3 momentum)
@@ -61,20 +55,59 @@ RayState integrateRay(vec3 origin, vec3 momentum)
     result.captured = false;
     result.steps = 0;
 
+    const float gravityStrength = 0.3;
+
     for (int i = 0; i < uMaxSteps; ++i)
     {
-        position += momentum * uStepSize;
+        vec3 k1Position = normalize(momentum);
+
+        vec3 k1Momentum =
+            gravityStrength *
+            computeMomentumDerivative(position);
+
+        vec3 midpointPosition =
+            position +
+            0.5 * uStepSize * k1Position;
+
+        vec3 midpointMomentum =
+            momentum +
+            0.5 * uStepSize * k1Momentum;
+
+        vec3 k2Position =
+            normalize(midpointMomentum);
+
+        vec3 k2Momentum =
+            gravityStrength *
+            computeMomentumDerivative(midpointPosition);
+
+        position +=
+            uStepSize *
+            k2Position;
+
+        momentum +=
+            uStepSize *
+            k2Momentum;
+
+        momentum =
+            normalize(momentum);
+
         result.steps = i + 1;
+        if (length(position) <= uEventHorizonRadius)
+        {
+            result.captured = true;
+            break;
+        }
+        float diskRadius = length(position.xz);
 
-        float r = length(position);
-
-        vec3 acceleration = computeAcceleration(position);
-        const float gravityStrength = 0.3;
-
-        momentum += gravityStrength * acceleration * uStepSize;
-        momentum = normalize(momentum);
-
-        if (length(position) > 100.0)
+        if (
+            abs(position.y) < 0.03 &&
+            diskRadius > 1.4 &&
+            diskRadius < 2.8
+        )
+        {
+            break;
+        }
+        if (length(position) > uInfluenceRadius)
         {
             result.escaped = true;
             break;
@@ -88,34 +121,65 @@ RayState integrateRay(vec3 origin, vec3 momentum)
 
 vec3 sampleEnvironment(vec3 direction)
 {
-    vec3 skyDirection = normalize(direction);
-    float u =
-        atan(skyDirection.z, skyDirection.x)
-        / (2.0 * 3.14159265);
+    direction = normalize(direction);
 
-    float v =
-        acos(skyDirection.y)
-        / 3.14159265;
-    u += 0.5;
-    float checkerSize = 20.0;
+    float t = 0.5 * (direction.y + 1.0);
 
-    float x =
-        floor(u * checkerSize);
-
-    float y =
-        floor(v * checkerSize);
-
-    float checker =
-        mod(x + y, 2.0);
-
-    vec3 color =
+    vec3 sky =
         mix(
-            vec3(0.1, 0.1, 0.1),
-            vec3(0.9, 0.9, 0.9),
-            checker
+            vec3(0.01, 0.01, 0.02),
+            vec3(0.02, 0.04, 0.08),
+            t
         );
 
-    return color;
+    float noise =
+        fract(
+            sin(
+                dot(
+                    direction.xy,
+                    vec2(127.1, 311.7)
+                )
+            ) * 43758.5453123
+        );
+
+    float star =
+        smoothstep(
+            0.9985,
+            1.0,
+            noise
+        );
+
+    return sky + star * vec3(8.0);
+}
+
+vec3 sampleAccretionDisk(vec3 position)
+{
+    float radius = length(position.xz);
+
+    if (radius < 1.4 || radius > 2.8)
+    {
+        return vec3(0.0);
+    }
+
+    float ring =
+        smoothstep(1.4, 1.6, radius) *
+        (1.0 - smoothstep(2.6, 2.8, radius));
+
+    vec3 inner =
+        vec3(1.0, 0.9, 0.6);
+
+    vec3 outer =
+        vec3(1.0, 0.35, 0.05);
+
+    vec3 color =
+        mix(inner, outer,
+            (radius - 1.4) / (2.8 - 1.4));
+    float glow =
+        1.0 +
+        0.3 *
+        sin(radius * 35.0);
+
+    return color * ring * glow * 5.0;
 }
 
 void main()
@@ -129,5 +193,21 @@ void main()
         );
 
 
-    FragColor = vec4(sampleEnvironment(ray.momentum), 1.0);
+    vec3 disk =
+        sampleAccretionDisk(ray.position);
+
+    if (length(disk) > 0.0)
+    {
+        FragColor = vec4(disk, 1.0);
+    }
+    else
+    {
+        FragColor =
+            vec4(sampleEnvironment(ray.momentum), 1.0);
+    }
+    if (ray.captured)
+    {
+        FragColor = vec4(0.0, 0.0, 0.0, 1.0);
+        return;
+    }
 }

@@ -14,6 +14,7 @@ public:
 private:
     void uploadCamera(const Scene& scene, int width, int height);
     void uploadSimulation(const Scene& scene);
+    void uploadBlackHole(const Scene& scene);
 
     Mesh m_triangle;
     Shader m_shader;

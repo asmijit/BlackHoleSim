@@ -7,6 +7,8 @@ project(
     LANGUAGES C CXX
 )
 
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
 find_package(glfw3 3.3 REQUIRED)
 find_package(glm REQUIRED)
 

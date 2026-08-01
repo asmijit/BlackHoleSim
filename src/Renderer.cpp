@@ -37,14 +37,6 @@ void Renderer::uploadSimulation(const Scene& scene)
         scene.simulation.gravitationalConstant
     );
     m_shader.setFloat(
-        "uSpeedOfLight",
-        scene.simulation.speedOfLight
-    );
-    m_shader.setFloat(
-        "uBlackHoleMass",
-        scene.blackHole.mass
-    );
-    m_shader.setFloat(
         "uStepSize",
         scene.simulation.stepSize
     );
@@ -62,6 +54,23 @@ void Renderer::render(const Scene& scene, int width, int height)
 
     uploadCamera(scene, width, height);
     uploadSimulation(scene);
+    uploadBlackHole(scene);
 
     m_triangle.draw();
+}
+
+void Renderer::uploadBlackHole(const Scene& scene)
+{
+    m_shader.setFloat(
+        "uBlackHoleMass",
+        scene.blackHole.mass
+    );
+    m_shader.setFloat(
+        "uEventHorizonRadius",
+        scene.blackHole.eventHorizonRadius
+    );
+    m_shader.setFloat(
+        "uInfluenceRadius",
+        scene.blackHole.influenceRadius
+    );
 }
