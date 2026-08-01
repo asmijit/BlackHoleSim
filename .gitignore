@@ -1,0 +1,27 @@
+# CMake-generated build trees
+/build/
+/cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+Makefile
+compile_commands.json
+
+# Compiled and runtime artifacts
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Editor and operating-system files
+.vscode/ipch/
+.vscode/*.db
+.idea/
+*.swp
+*~
+.DS_Store

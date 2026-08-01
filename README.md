@@ -11,6 +11,10 @@ It renders:
 
 > This is an educational visual simulation, not a numerically accurate general-relativistic Schwarzschild solver.
 
+## Inspiration
+
+This project is inspired by Kavan's [black_hole simulator](https://github.com/kavan010/black_hole), particularly its exploration of ray tracing, accretion disks, and black-hole visualization. This repository is an independent implementation built around its own CMake/GLAD engine architecture.
+
 ## Requirements
 
 - CMake 3.20 or newer
