@@ -29,6 +29,22 @@ def match_int(source: str, pattern: str, description: str) -> int:
     return int(found.group(1))
 
 
+def function_body(source: str, signature: str) -> str:
+    start = source.find(signature)
+    if start == -1:
+        raise ValueError(f"Could not find {signature}.")
+    body_start = source.find("{", start)
+    depth = 0
+    for index in range(body_start, len(source)):
+        if source[index] == "{":
+            depth += 1
+        elif source[index] == "}":
+            depth -= 1
+            if depth == 0:
+                return source[body_start : index + 1]
+    raise ValueError(f"Could not parse {signature}.")
+
+
 def benchmark() -> dict[str, int | str]:
     window = read("include/Window.hpp")
     settings = read("include/SimulationSettings.hpp")
@@ -74,8 +90,13 @@ def benchmark() -> dict[str, int | str]:
     if component_count % components_per_vertex:
         raise ValueError("Vertex buffer component count is not divisible by three.")
     vertex_count = component_count // components_per_vertex
-    uniform_updates = len(
-        re.findall(r"m_shader\.set(?:Vec2|Vec3|Float|Int)\(", renderer)
+    uniform_updates = sum(
+        len(re.findall(r"m_shader\.set(?:Vec2|Vec3|Float|Int)\(", body))
+        for body in (
+            function_body(renderer, "void Renderer::uploadCamera"),
+            function_body(renderer, "void Renderer::uploadSimulation"),
+            function_body(renderer, "void Renderer::uploadBlackHole"),
+        )
     )
 
     pixels = width * height

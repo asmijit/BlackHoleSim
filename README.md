@@ -76,16 +76,55 @@ Defaults are deliberately kept in ordinary scene structs:
 
 Higher step counts improve the ray path at a GPU cost. Keep `stepSize` small enough that rays do not jump across the event horizon or accretion disk.
 
-## Reproducible workload benchmark
+## Benchmarking
 
-The project includes a source-audited benchmark script that validates the default renderer configuration and reports deterministic **upper-bound workload metrics**. It is deliberately not an FPS benchmark: frame rate depends on the GPU, graphics driver, display configuration, and vsync.
+The project includes two complementary benchmarks: a source-audited workload report for deterministic limits, and an opt-in runtime GPU benchmark for hardware-specific results. The runtime benchmark measures GPU render work only: it disables vsync and excludes buffer swaps, so it should not be described as display FPS or end-to-end frame time.
+
+### Reference result
+
+This result was captured with the checked-in default scene and a 600-step maximum:
+
+| Metric | Result |
+| --- | ---: |
+| Actual framebuffer resolution | 2400 × 1350 |
+| Warm-up frames | 120 |
+| Timed frames | 300 |
+| Mean GPU render time | 157.332 ms |
+| Median GPU render time | 158.609 ms |
+| P95 GPU render time | 159.075 ms |
+| Average executed RK2 steps per ray | 296.280 |
+| GPU / driver | AMD Radeon Graphics; Mesa 26.1.0-arch2.1 |
+| OpenGL context | 4.6 Compatibility Profile |
+
+The command requested a 1920 × 1080 window, but desktop scaling produced a 2400 × 1350 framebuffer. The framebuffer resolution printed by the program is the authoritative benchmark resolution.
+
+### Run the GPU benchmark on your device
+
+Build in Release mode, then run from `build/bin` so the shader assets are found:
+
+```bash
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build --parallel
+cd build/bin
+./BlackHoleSimulator --benchmark --width 1920 --height 1080 --warmup 120 --frames 300
+```
+
+The benchmark starts with a reset, stationary camera; warms up the GPU; collects one `GL_TIME_ELAPSED` sample per timed frame; and closes automatically when complete. It prints the actual framebuffer resolution, GPU renderer and OpenGL driver version, mean/median/P95 GPU render time, and average executed RK2 steps per ray. Step statistics are collected in a separate, untimed instrumentation pass.
+
+For comparable runs, close GPU-heavy applications and retain the same Release build, resolution, step cap, warm-up count, and sample count. Desktop scaling can make the actual framebuffer differ from the requested `--width` and `--height`; always report the resolution printed by the program. On the reference display's 125% scaling, requesting `--width 1536 --height 864` yields a 1920 × 1080 framebuffer.
+
+Other benchmark options are `--width N`, `--height N`, `--warmup N`, and `--frames N`. Run `./BlackHoleSimulator --help` for the command synopsis.
+
+### Static workload report
+
+The source-audited script validates the default renderer configuration and reports deterministic upper bounds; it does not measure hardware performance.
 
 ```bash
 python3 scripts/benchmark.py
 python3 scripts/benchmark.py --json
 ```
 
-For the default 800x600 configuration, the benchmark verifies:
+For the default 800 × 600 interactive configuration, it verifies:
 
 | Metric | Value |
 | --- | ---: |
@@ -99,3 +138,4 @@ For the default 800x600 configuration, the benchmark verifies:
 | Application-managed geometry | 72-byte static vertex buffer |
 | Renderer state updates | 17 uniform updates per frame |
 
+Rays often escape, hit the event horizon, or intersect the disk before reaching the 600-step cap, so these workload figures are conservative upper bounds rather than average per-frame counts.

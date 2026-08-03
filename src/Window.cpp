@@ -2,7 +2,8 @@
 #include <glad/glad.h>
 #include <iostream>
 
-Window::Window()
+Window::Window(int width, int height)
+    : m_width(width), m_height(height)
 {
     std::cout<<"Window constructor called...\n";
 }

@@ -10,7 +10,7 @@ private:
     int m_height{600};
 
 public:
-    Window();
+    explicit Window(int width = 800, int height = 600);
 
     bool create();
     void destroy();

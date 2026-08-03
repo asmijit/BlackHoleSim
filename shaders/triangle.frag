@@ -21,6 +21,12 @@ uniform float uInfluenceRadius;
 uniform float uDiskInnerRadius;
 uniform float uDiskOuterRadius;
 uniform float uDiskHalfThickness;
+uniform int uCollectStepStats;
+
+layout(std430, binding = 0) buffer StepStatistics
+{
+    uint raySteps[];
+};
 
 const float PI = 3.14159265358979323846;
 
@@ -221,6 +227,13 @@ vec3 shadeAccretionDisk(vec3 position)
 void main()
 {
     RayState ray = traceRay(generatePrimaryRay());
+
+    if (uCollectStepStats != 0)
+    {
+        ivec2 pixel = ivec2(gl_FragCoord.xy);
+        uint index = uint(pixel.y) * uint(uResolution.x) + uint(pixel.x);
+        raySteps[index] = uint(ray.steps);
+    }
 
     vec3 color;
     if (ray.captured)

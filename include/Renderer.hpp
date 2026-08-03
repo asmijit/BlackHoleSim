@@ -10,6 +10,7 @@ class Renderer
 public:
     bool initialize();
     void render(const Scene& scene, int width, int height);
+    double measureAverageRaySteps(const Scene& scene, int width, int height);
 
 private:
     void uploadCamera(const Scene& scene, int width, int height);
