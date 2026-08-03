@@ -99,4 +99,3 @@ For the default 800x600 configuration, the benchmark verifies:
 | Application-managed geometry | 72-byte static vertex buffer |
 | Renderer state updates | 17 uniform updates per frame |
 
-Rays frequently exit, hit the event horizon, or intersect the disk before reaching the 600-step cap, so these are conservative upper bounds rather than average per-frame counts. For an FPS claim, record average FPS, 1% low FPS, and median frame time on the target machine and always include the GPU model, driver, resolution, and vsync state.
