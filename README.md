@@ -75,3 +75,28 @@ Defaults are deliberately kept in ordinary scene structs:
 - `include/SimulationSettings.hpp`: gravity scale, integration step size, and maximum steps.
 
 Higher step counts improve the ray path at a GPU cost. Keep `stepSize` small enough that rays do not jump across the event horizon or accretion disk.
+
+## Reproducible workload benchmark
+
+The project includes a source-audited benchmark script that validates the default renderer configuration and reports deterministic **upper-bound workload metrics**. It is deliberately not an FPS benchmark: frame rate depends on the GPU, graphics driver, display configuration, and vsync.
+
+```bash
+python3 scripts/benchmark.py
+python3 scripts/benchmark.py --json
+```
+
+For the default 800x600 configuration, the benchmark verifies:
+
+| Metric | Value |
+| --- | ---: |
+| Primary rays per frame | 480,000 |
+| Integration method | Midpoint (RK2) |
+| Maximum integration steps per ray | 600 |
+| Maximum integration steps per frame | 288,000,000 |
+| Maximum gravity evaluations per frame | 576,000,000 |
+| Maximum accretion-disk intersection tests per frame | 288,000,000 |
+| Rendering commands | One draw call for a two-triangle full-screen quad |
+| Application-managed geometry | 72-byte static vertex buffer |
+| Renderer state updates | 17 uniform updates per frame |
+
+Rays frequently exit, hit the event horizon, or intersect the disk before reaching the 600-step cap, so these are conservative upper bounds rather than average per-frame counts. For an FPS claim, record average FPS, 1% low FPS, and median frame time on the target machine and always include the GPU model, driver, resolution, and vsync state.
